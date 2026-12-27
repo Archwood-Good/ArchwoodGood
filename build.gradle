@@ -207,11 +207,11 @@ jar {
     manifest {
         attributes([
                 "Specification-Title"     : "ArsNouveau Addon",
-                "Specification-Vendor"    : "exampleDev",
+                "Specification-Vendor"    : "Xel'Bayria",
                 "Specification-Version"   : "1", // We are version 1 of ourselves
                 "Implementation-Title"    : project.name,
                 "Implementation-Version"  : "${version}",
-                "Implementation-Vendor"   : "exampleDev",
+                "Implementation-Vendor"   : "Xel'Bayria",
                 "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
         ])
     }
@@ -247,7 +247,10 @@ publisher {
     setCurseEnvironment("both")
 
     setArtifact(tasks.jar)
-    addAdditionalFile(tasks.sourcesJar)
+    addAdditionalFile {
+        artifact tasks.sourcesJar
+        fileType "sources-jar"
+    }
 
         setDisplayName("${mod_id}-${mod_version}-neoforge")
         modrinthDepends {
