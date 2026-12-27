@@ -50,6 +50,7 @@ public class AWGBlockStatesDatagen {
                         Block wallSign = woodType.getBlockOfThis(VanillaWoodChildKeys.WALL_SIGN);
                         Block hangingSign = woodType.getBlockOfThis(VanillaWoodChildKeys.HANGING_SIGN);
                         Block wallHangingSign = woodType.getBlockOfThis(VanillaWoodChildKeys.WALL_HANGING_SIGN);
+                        Block barrel = woodType.getBlockOfThis("barrel");
 
                         generateLogFiles(log, models(), this);
                         if (stripped_log != null)
@@ -82,6 +83,8 @@ public class AWGBlockStatesDatagen {
 
                         if (hangingSign != null)
                             hangingSignBlock((CeilingHangingSignBlock) hangingSign, (WallHangingSignBlock) wallHangingSign, Utils.getID(planks).withPrefix("block/"));
+
+                        if (barrel != null) generateBarrelFiles(barrel, models(), this);
                     }
 
                 }
@@ -108,6 +111,7 @@ public class AWGBlockStatesDatagen {
                         Block sapling = woodType.getBlockOfThis(VanillaWoodChildKeys.SAPLING);
                         Block sign = woodType.getBlockOfThis(VanillaWoodChildKeys.SIGN);
                         Block hangingSign = woodType.getBlockOfThis(VanillaWoodChildKeys.HANGING_SIGN);
+                        Block barrel = woodType.getBlockOfThis("barrel");
 
                         simpleBlockItem(planks);
 
@@ -141,6 +145,7 @@ public class AWGBlockStatesDatagen {
                             getBuilder(Utils.getID(hangingSign).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
                                     .texture("layer0", Utils.getID(hangingSign).withPrefix("item/"));
 
+                        if (barrel != null) simpleBlockItem(barrel);
                     }
 
                 }
@@ -343,6 +348,52 @@ public class AWGBlockStatesDatagen {
 //      └──────────────────────────────────────────────────────────┘
     public static ModelFile getUncheckedModel(ResourceLocation registry) {
         return new ModelFile.UncheckedModelFile(registry.getNamespace() + ":block/" + registry.getPath());
+    }
+
+    public static void generateBarrelFiles(Block barrel, BlockModelProvider models, BlockStateProvider blockStateProvider) {
+        ResourceLocation barrelLoc = Utils.getID(barrel).withPrefix("block/");
+        ResourceLocation sideTexture = barrelLoc.withSuffix("_side");
+        ResourceLocation topTexture = ArsNouveau.prefix("block/barrel_top");
+        ResourceLocation openTopTexture = topTexture.withSuffix("_open");
+        ResourceLocation bottomTexture = ArsNouveau.prefix("block/barrel_bottom");
+
+        ModelFile closedModel = models.cubeBottomTop(
+                barrelLoc.toString(),
+                sideTexture,
+                bottomTexture,
+                topTexture
+        );
+        ModelFile openModel = models.cubeBottomTop(
+                barrelLoc + "_open",
+                sideTexture,
+                bottomTexture,
+                openTopTexture
+        );
+
+        blockStateProvider.getVariantBuilder(barrel)
+                .forAllStates(state -> {
+                    Direction facing = state.getValue(BlockStateProperties.FACING);
+                    boolean open = state.getValue(BlockStateProperties.OPEN);
+
+                    int xRot = switch (facing) {
+                        case UP -> 0;
+                        case DOWN -> 180;
+                        default -> 90;
+                    };
+
+                    int yRot = switch (facing) {
+                        case EAST -> 90;
+                        case SOUTH -> 180;
+                        case WEST -> 270;
+                        default -> 0; // UP, DOWN, NORTH
+                    };
+
+                    return ConfiguredModel.builder()
+                            .modelFile(open ? openModel : closedModel)
+                            .rotationX(xRot)
+                            .rotationY(yRot)
+                            .build();
+                });
     }
 
     /// Generate models/block & blockstates file for LOG
