@@ -55,6 +55,7 @@ public final class AncientArchwoodExclusionPlacement extends PlacementFilter {
     protected boolean shouldPlace(PlacementContext context, RandomSource random, BlockPos pos) {
         // Natural tree generation no longer uses this modifier. Keep it permissive
         // for compatibility with any existing placed-feature references.
+        return true;
     }
 
     /**
@@ -165,7 +166,7 @@ public final class AncientArchwoodExclusionPlacement extends PlacementFilter {
      * grass that belongs to the Ancient Archwood structure itself.
      */
     public static boolean isInsideAncientStructure(WorldGenRegion region, BlockPos pos) {
-        for (BoundingBox box : getAncientArchwoodBoxes(region, pos, AWGConfigCache.ancientArchwoodExclusionRadius())) {
+        for (BoundingBox box : getAncientArchwoodBoxes(region, pos, 5)) {
             if (box.isInside(pos)) {
                 return true;
             }
