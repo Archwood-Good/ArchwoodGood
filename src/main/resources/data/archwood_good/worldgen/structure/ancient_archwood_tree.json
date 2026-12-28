@@ -3,7 +3,7 @@
   "biomes": "#archwood_good:has_structure/ancient_archwood_tree",
   "step": "surface_structures",
   "spawn_overrides": {},
-  "terrain_adaptation": "beard_thin",
+  "terrain_adaptation": "beard_box",
   "start_pool": "archwood_good:ancient_archwood_tree",
   "size": 1,
   "start_height": {
