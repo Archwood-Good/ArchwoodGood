@@ -239,6 +239,7 @@ publisher {
     setModrinthID(modrinth_project_id)
     setCurseID(curseforge_project_id)
 
+    setDisplayName("${mod_id}-${minecraft_version}-${mod_version}-")
     setGameVersions(minecraft_version)
     setLoaders("neoforge")
     setChangelog(changelogText)
@@ -252,23 +253,20 @@ publisher {
         fileType "sources-jar"
     }
 
-        setDisplayName("${mod_id}-${mod_version}-neoforge")
-        modrinthDepends {
-            required("ars-nouveau")
-            optional("ars-elemental")
-            optional("every-compat")
-            optional("terrablender-neoforge")
-            optional("cloth-config")
-        }
+    modrinthDepends {
+        required("ars-nouveau")
+        optional("ars-elemental")
+        optional("every-compat")
+        optional("terrablender-neoforge")
+        optional("cloth-config")
+    }
 
-        curseDepends {
-            required("ars-nouveau")
-            optional("ars-elemental")
-            optional("every-compat")
-            optional("terrablender-neoforge")
-            optional("cloth-config")
-
-
+    curseDepends {
+        required("ars-nouveau")
+        optional("ars-elemental")
+        optional("every-compat")
+        optional("terrablender-neoforge")
+        optional("cloth-config")
     }
 }
 
