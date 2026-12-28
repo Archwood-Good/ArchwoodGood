@@ -1,7 +1,6 @@
 package com.alexthw.archwood_good.worldgen;
 
 import com.alexthw.archwood_good.ArchwoodGood;
-import com.alexthw.archwood_good.config.AWGConfigCache;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
@@ -54,14 +53,8 @@ public final class AncientArchwoodExclusionPlacement extends PlacementFilter {
 
     @Override
     protected boolean shouldPlace(PlacementContext context, RandomSource random, BlockPos pos) {
-        if (!AWGConfigCache.ancientArchwoodExclusionEnabled()) return true;
-
-        int radius = AWGConfigCache.ancientArchwoodExclusionRadius();
-        if (radius <= 0 || !(context.getLevel() instanceof WorldGenRegion region)) return true;
-
-        // This placement modifier is an exclusion filter: allow generation only
-        // when the candidate position is OUTSIDE the Ancient Archwood exclusion zone.
-        return !isWithinAncientExclusion(region, pos, radius);
+        // Natural tree generation no longer uses this modifier. Keep it permissive
+        // for compatibility with any existing placed-feature references.
     }
 
     /**
