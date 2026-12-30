@@ -50,6 +50,13 @@ public class AWGCompostablesProvider extends DataMapProvider {
             }
         }
 
+        compostable.add(Utils.getID(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get()), new Compostable(0.3F), false);
+        compostable.add(Utils.getID(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get()), new Compostable(0.3F), false);
+        compostable.add(Utils.getID(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get()), new Compostable(0.3F), false);
+        compostable.add(Utils.getID(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get()), new Compostable(0.3F), false);
+        compostable.add(Utils.getID(com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get()), new Compostable(0.65F), false);
+        compostable.add(Utils.getID(com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get()), new Compostable(0.65F), false);
+
         compostable.build();
 
     }
