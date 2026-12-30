@@ -1,8 +1,8 @@
 {
   "credit": "Made with Blockbench",
   "textures": {
-    "2": "archwood_good:block/archfruit/wispberry_pod_1",
-    "particle": "archwood_good:block/archfruit/wispberry_pod_1"
+    "2": "archwood_good:block/archfruit/wispberry_archfruit_pod_1",
+    "particle": "archwood_good:block/archfruit/wispberry_archfruit_pod_1"
   },
   "render_type": "cutout",
   "elements": [
