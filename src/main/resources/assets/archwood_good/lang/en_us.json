@@ -97,5 +97,19 @@
   "block.ars_nouveau.potted_blue_archwood_sapling": "Potted Cascading Archwood Sapling",
   "block.ars_elemental.potted_yellow_archwood_sapling": "Potted Flashing Archwood Sapling",
   "block.ars_nouveau.potted_green_archwood_sapling": "Potted Flourishing Archwood Sapling",
-  "block.ars_nouveau.potted_purple_archwood_sapling": "Potted Vexing Archwood Sapling"
+  "block.ars_nouveau.potted_purple_archwood_sapling": "Potted Vexing Archwood Sapling",
+  "block.archwood_good.cyan_archwood_log": "Cyan Archwood Log",
+  "block.archwood_good.stripped_cyan_archwood_log": "Stripped Cyan Archwood Log",
+  "block.archwood_good.cyan_archwood_leaves": "Cyan Archwood Leaves",
+  "block.archwood_good.cyan_archwood_sapling": "Cyan Archwood Sapling",
+  "block.archwood_good.pink_archwood_log": "Pink Archwood Log",
+  "block.archwood_good.stripped_pink_archwood_log": "Stripped Pink Archwood Log",
+  "block.archwood_good.pink_archwood_leaves": "Pink Archwood Leaves",
+  "block.archwood_good.pink_archwood_sapling": "Pink Archwood Sapling",
+  "block.archwood_good.wispberry_pod": "Wispberry",
+  "item.archwood_good.wispberry_pod": "Wispberry",
+  "block.archwood_good.heartblossom_pod": "Heartblossom",
+  "item.archwood_good.heartblossom_pod": "Heartblossom",
+  "block.archwood_good.potted_cyan_archwood_sapling": "Potted Cyan Archwood Sapling",
+  "block.archwood_good.potted_pink_archwood_sapling": "Potted Pink Archwood Sapling"
 }
