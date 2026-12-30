@@ -125,6 +125,25 @@ public class AWGLootTables extends LootTableProvider {
                 }
             }
 
+            // Cyan and Pink Archwood are tree-only sets, so register their drops explicitly.
+            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get());
+            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get());
+            registerLeavesAndSticks(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get(),
+                    com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get());
+            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get());
+            add(com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get(),
+                    LootTable.lootTable().withPool(POD_BUILDER(com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get().asItem(),
+                            com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get())));
+
+            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_LOG.get());
+            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get());
+            registerLeavesAndSticks(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get(),
+                    com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get());
+            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get());
+            add(com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get(),
+                    LootTable.lootTable().withPool(POD_BUILDER(com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get().asItem(),
+                            com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get())));
+
         }
 
         public void registerDropSelf(Block block) {
