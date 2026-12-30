@@ -89,6 +89,21 @@ public class AWGBlockStatesDatagen {
 
                 }
 
+                // Cyan & Pink Archwood tree-only blockstates.
+                generateLogFiles(AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get(), models(), this);
+                generateLogFiles(AWGBlockRegistry.PINK_ARCHWOOD_LOG.get(), models(), this);
+                generateStrippedLogFiles(AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get(), models(), this);
+                generateStrippedLogFiles(AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get(), models(), this);
+                generateLeavesFiles(AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get(), models(), this);
+                generateLeavesFiles(AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get(), models(), this);
+                simpleBlock(AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get(), models()
+                        .cross("cyan_archwood_sapling", ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "block/cyan_archwood_sapling"))
+                        .renderType("cutout"));
+                simpleBlock(AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get(), models()
+                        .cross("pink_archwood_sapling", ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "block/pink_archwood_sapling"))
+                        .renderType("cutout"));
+
+
             }
         });
 
