@@ -9,6 +9,8 @@ public class AWGPlacedFeatures {
 
     public static final ResourceKey<PlacedFeature> PLACED_ORANGE_TREE_KEY = register("placed_orange_archwood_tree");
     public static final ResourceKey<PlacedFeature> PLACED_WHITE_TREE_KEY = register("placed_white_archwood_tree");
+    public static final ResourceKey<PlacedFeature> PLACED_CYAN_TREE_KEY = register("placed_cyan_archwood_tree");
+    public static final ResourceKey<PlacedFeature> PLACED_PINK_TREE_KEY = register("placed_pink_archwood_tree");
     public static final ResourceKey<PlacedFeature> PLACED_ORANGE_WHITE_KEY = register("placed_orange_white_archwoods");
     public static final ResourceKey<PlacedFeature> PLACED_RARE_ORANGE_WHITE_KEY = register("placed_rare_orange_white_archwoods");
 
