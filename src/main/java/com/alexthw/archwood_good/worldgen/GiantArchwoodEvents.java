@@ -24,7 +24,9 @@ public class GiantArchwoodEvents {
             ResourceLocation.parse("ars_nouveau:purple_archwood_sapling"), AWGConfiguredFeatures.GIANT_PURPLE_TREE_KEY,
             ResourceLocation.parse("ars_elemental:yellow_archwood_sapling"), AWGConfiguredFeatures.GIANT_YELLOW_TREE_KEY,
             ResourceLocation.parse("archwood_good:orange_archwood_sapling"), AWGConfiguredFeatures.GIANT_ORANGE_TREE_KEY,
-            ResourceLocation.parse("archwood_good:white_archwood_sapling"), AWGConfiguredFeatures.GIANT_WHITE_TREE_KEY
+            ResourceLocation.parse("archwood_good:white_archwood_sapling"), AWGConfiguredFeatures.GIANT_WHITE_TREE_KEY,
+            ResourceLocation.parse("archwood_good:cyan_archwood_sapling"), AWGConfiguredFeatures.GIANT_CYAN_TREE_KEY,
+            ResourceLocation.parse("archwood_good:pink_archwood_sapling"), AWGConfiguredFeatures.GIANT_PINK_TREE_KEY
     );
 
     @SubscribeEvent
