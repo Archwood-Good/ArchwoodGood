@@ -10,6 +10,8 @@ public class AWGConfiguredFeatures {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> ORANGE_SAPLING_TREE_KEY = register("orange_archwood_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> WHITE_SAPLING_TREE_KEY = register("white_archwood_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> CYAN_SAPLING_TREE_KEY = register("cyan_archwood_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> PINK_SAPLING_TREE_KEY = register("pink_archwood_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> FADING_SAPLING_TREE_KEY = ResourceKey.create(
             Registries.CONFIGURED_FEATURE, ArsNouveau.prefix("fading_archwood_tree"));
 
