@@ -154,6 +154,19 @@ public class AWGBlockTagsProvider extends BlockTagsProvider {
 
         }
 
+        /// Cyan and Pink tree-only log sets (not registered as WoodTypes)
+        Block cyanLog = AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get();
+        Block strippedCyanLog = AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get();
+        Block pinkLog = AWGBlockRegistry.PINK_ARCHWOOD_LOG.get();
+        Block strippedPinkLog = AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get();
+
+        this.tag(ARCHWOOD_LOGS_TAG).add(cyanLog, pinkLog);
+        this.tag(STRIPPED_ARCHWOOD_LOGS_TAG).add(strippedCyanLog, strippedPinkLog);
+        this.tag(ARCHWOODS_TAG).add(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
+        this.tag(STRIPPED_ARCHWOODS_TAG).add(strippedCyanLog, strippedPinkLog);
+        this.tag(ARCHWOODS_TAG).add(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
+        logsTag(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
+
         /// FADING_ARCHWOOD
         this.tag(ARCHWOODS_TAG).add(
                 AWGBlockRegistry.FADING_ARCHWOOD_LOG.get(),
