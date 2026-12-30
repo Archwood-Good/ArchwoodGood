@@ -21,6 +21,18 @@ public class AWGTreeGrowers {
             Optional.of(AWGConfiguredFeatures.WHITE_SAPLING_TREE_KEY),
             Optional.empty());
 
+    public static final TreeGrower CYAN_ARCHWOOD_TREE = new TreeGrower(
+            ArchwoodGood.res("cyan_archwood_tree").toString(),
+            Optional.empty(),
+            Optional.of(AWGConfiguredFeatures.CYAN_SAPLING_TREE_KEY),
+            Optional.empty());
+
+    public static final TreeGrower PINK_ARCHWOOD_TREE = new TreeGrower(
+            ArchwoodGood.res("pink_archwood_tree").toString(),
+            Optional.empty(),
+            Optional.of(AWGConfiguredFeatures.PINK_SAPLING_TREE_KEY),
+            Optional.empty());
+
     public static final TreeGrower FADING_ARCHWOOD_TREE = new TreeGrower(
             ArsNouveau.prefix("fading_archwood_tree").toString(),
             Optional.of(AWGConfiguredFeatures.GIANT_FADING_TREE_KEY),
