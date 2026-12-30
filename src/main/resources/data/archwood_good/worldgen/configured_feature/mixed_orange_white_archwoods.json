@@ -3,7 +3,9 @@
   "config": {
     "features": [
       "archwood_good:placed_orange_archwood_tree",
-      "archwood_good:placed_white_archwood_tree"
+      "archwood_good:placed_white_archwood_tree",
+      "archwood_good:placed_cyan_archwood_tree",
+      "archwood_good:placed_pink_archwood_tree"
     ]
   }
 }
