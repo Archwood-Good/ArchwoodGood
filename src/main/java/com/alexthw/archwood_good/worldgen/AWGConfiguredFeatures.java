@@ -17,6 +17,8 @@ public class AWGConfiguredFeatures {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> GIANT_ORANGE_TREE_KEY = register("giant_orange_archwood_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GIANT_WHITE_TREE_KEY = register("giant_white_archwood_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> GIANT_CYAN_TREE_KEY = register("giant_cyan_archwood_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> GIANT_PINK_TREE_KEY = register("giant_pink_archwood_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GIANT_FADING_TREE_KEY = register("giant_fading_archwood_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GIANT_BLUE_TREE_KEY = register("giant_blue_archwood_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> GIANT_RED_TREE_KEY = register("giant_red_archwood_tree");
