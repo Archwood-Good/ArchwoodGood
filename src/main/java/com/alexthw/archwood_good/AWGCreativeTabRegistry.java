@@ -29,10 +29,10 @@ public class AWGCreativeTabRegistry {
                     }
                 }
                 // Fruit items are registered separately from their crop blocks.
-                output.accept(AWGItemRegistry.DAWNBERRY_POD.get());
-                output.accept(AWGItemRegistry.LIGHTCHEE_POD.get());
-                output.accept(AWGItemRegistry.WISPBERRY_POD.get());
-                output.accept(AWGItemRegistry.HEARTBLOSSOM_POD.get());
+                output.accept(new ItemStack(AWGItemRegistry.DAWNBERRY_POD.get(), 1));
+                output.accept(new ItemStack(AWGItemRegistry.LIGHTCHEE_POD.get(), 1));
+                output.accept(new ItemStack(AWGItemRegistry.WISPBERRY_POD.get(), 1));
+                output.accept(new ItemStack(AWGItemRegistry.HEARTBLOSSOM_POD.get(), 1));
 
             }).withTabsBefore(CreativeTabRegistry.BLOCKS.getKey())
             .build());
