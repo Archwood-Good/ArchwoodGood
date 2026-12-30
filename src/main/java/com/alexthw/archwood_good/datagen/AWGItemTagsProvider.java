@@ -121,6 +121,19 @@ public class AWGItemTagsProvider extends ItemTagsProvider {
             }
 
         }
+        /// Cyan and Pink tree-only log sets (not registered as WoodTypes)
+        Item cyanLog = AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get().asItem();
+        Item strippedCyanLog = AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get().asItem();
+        Item pinkLog = AWGBlockRegistry.PINK_ARCHWOOD_LOG.get().asItem();
+        Item strippedPinkLog = AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get().asItem();
+
+        this.tag(ARCHWOOD_LOGS_TAG).add(cyanLog, pinkLog);
+        this.tag(STRIPPED_ARCHWOOD_LOGS_TAG).add(strippedCyanLog, strippedPinkLog);
+        this.tag(ARCHWOODS_TAG).add(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
+        this.tag(STRIPPED_ARCHWOODS_TAG).add(strippedCyanLog, strippedPinkLog);
+        this.tag(ItemTags.LOGS).add(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
+        this.tag(ItemTags.LOGS_THAT_BURN).add(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
+
         copy(BlockTags.LOGS, ItemTags.LOGS);
         copy(BlockTags.LOGS_THAT_BURN, ItemTags.LOGS_THAT_BURN);
         copy(BlockTags.PLANKS, ItemTags.PLANKS);
