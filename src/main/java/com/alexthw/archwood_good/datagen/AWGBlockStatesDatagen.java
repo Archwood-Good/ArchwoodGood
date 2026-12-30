@@ -150,9 +150,25 @@ public class AWGBlockStatesDatagen {
 
                 }
 
+                // Cyan & Pink Archwood tree-only blocks.
+                for (Block log : new Block[]{AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get(), AWGBlockRegistry.PINK_ARCHWOOD_LOG.get()}) {
+                    getBuilder(Utils.getID(log).toString()).parent(getUncheckedModel(Utils.getID(log)));
+                }
+                for (Block log : new Block[]{AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get(), AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get()}) {
+                    getBuilder(Utils.getID(log).toString()).parent(getUncheckedModel(Utils.getID(log)));
+                }
+                simpleBlockItem(AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get());
+                simpleBlockItem(AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get());
+                for (Block sapling : new Block[]{AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get(), AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get()}) {
+                    getBuilder(Utils.getID(sapling).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
+                            .texture("layer0", Utils.getID(sapling).withPrefix("block/"));
+                }
+
                 // ARCHFRUITS
                 withExistingParent(Utils.getID(AWGItemRegistry.DAWNBERRY_POD).getPath(), GENERATED).texture("layer0", Utils.getID(AWGItemRegistry.DAWNBERRY_POD).withPrefix("item/archfruit/"));
                 withExistingParent(Utils.getID(AWGItemRegistry.LIGHTCHEE_POD).getPath(), GENERATED).texture("layer0", Utils.getID(AWGItemRegistry.LIGHTCHEE_POD).withPrefix("item/archfruit/"));
+                withExistingParent(Utils.getID(AWGItemRegistry.WISPBERRY_POD).getPath(), GENERATED).texture("layer0", Utils.getID(AWGItemRegistry.WISPBERRY_POD).withPrefix("item/archfruit/"));
+                withExistingParent(Utils.getID(AWGItemRegistry.HEARTBLOSSOM_POD).getPath(), GENERATED).texture("layer0", Utils.getID(AWGItemRegistry.HEARTBLOSSOM_POD).withPrefix("item/archfruit/"));
 
             }
         });
