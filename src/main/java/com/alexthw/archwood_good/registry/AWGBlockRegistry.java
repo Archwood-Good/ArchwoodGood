@@ -189,6 +189,27 @@ public class AWGBlockRegistry {
     public static BlockRegistryWrapper<MagicLeaves> WHITE_ARCHWOOD_LEAVES = registerBlockAndItemForAWG("white_archwood_leaves", () ->
             createLeavesBlock(MapColor.SNOW));
 
+    /// ─────────────────────────────────── Cyan & Pink Archwood ────────────────────────────────
+    // Tree-only sets: these intentionally do not join the full WoodType child registry.
+    public static DeferredHolder<Block, ? extends Block> STRIPPED_CYAN_ARCHWOOD_LOG = addBlockForAWG("stripped_cyan_archwood_log", () ->
+            new RotatedPillarBlock(WOOD_PROP));
+    public static DeferredHolder<Block, ? extends Block> CYAN_ARCHWOOD_LOG = addBlockForAWG("cyan_archwood_log", () ->
+            new StrippableLog(WOOD_PROP, () -> STRIPPED_CYAN_ARCHWOOD_LOG.get()));
+    public static DeferredHolder<Block, ? extends Block> STRIPPED_PINK_ARCHWOOD_LOG = addBlockForAWG("stripped_pink_archwood_log", () ->
+            new RotatedPillarBlock(WOOD_PROP));
+    public static DeferredHolder<Block, ? extends Block> PINK_ARCHWOOD_LOG = addBlockForAWG("pink_archwood_log", () ->
+            new StrippableLog(WOOD_PROP, () -> STRIPPED_PINK_ARCHWOOD_LOG.get()));
+
+    public static BlockRegistryWrapper<SaplingBlock> CYAN_ARCHWOOD_SAPLING = registerBlockAndItemForAWG("cyan_archwood_sapling", () ->
+            new SaplingBlock(CYAN_ARCHWOOD_TREE, SAP_PROP));
+    public static BlockRegistryWrapper<SaplingBlock> PINK_ARCHWOOD_SAPLING = registerBlockAndItemForAWG("pink_archwood_sapling", () ->
+            new SaplingBlock(PINK_ARCHWOOD_TREE, SAP_PROP));
+
+    public static BlockRegistryWrapper<MagicLeaves> CYAN_ARCHWOOD_LEAVES = registerBlockAndItemForAWG("cyan_archwood_leaves", () ->
+            createLeavesBlock(MapColor.COLOR_CYAN));
+    public static BlockRegistryWrapper<MagicLeaves> PINK_ARCHWOOD_LEAVES = registerBlockAndItemForAWG("pink_archwood_leaves", () ->
+            createLeavesBlock(MapColor.COLOR_PINK));
+
     /// ───────────────────────────────────── Sign ──────────────────────────────────────
 
     // Archwood Good
