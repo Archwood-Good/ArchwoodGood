@@ -164,7 +164,6 @@ public class AWGBlockTagsProvider extends BlockTagsProvider {
         this.tag(STRIPPED_ARCHWOOD_LOGS_TAG).add(strippedCyanLog, strippedPinkLog);
         this.tag(ARCHWOODS_TAG).add(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
         this.tag(STRIPPED_ARCHWOODS_TAG).add(strippedCyanLog, strippedPinkLog);
-        this.tag(ARCHWOODS_TAG).add(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
         logsTag(cyanLog, strippedCyanLog, pinkLog, strippedPinkLog);
 
         /// FADING_ARCHWOOD
