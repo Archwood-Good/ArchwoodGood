@@ -1,6 +1,5 @@
 package com.alexthw.archwood_good.worldgen;
 
-import com.alexthw.archwood_good.config.AWGConfigCache;
 import com.mojang.serialization.Codec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.WorldGenRegion;
@@ -17,16 +16,14 @@ import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConf
  * Only existing grass blocks are replaced, keeping the effect subtle and natural.
  */
 public class AncientArchwoodGroundFeature extends Feature<NoneFeatureConfiguration> {
+    private static final int DECORATION_RADIUS = 5;
+
     public AncientArchwoodGroundFeature(Codec<NoneFeatureConfiguration> codec) {
         super(codec);
     }
 
     @Override
     public boolean place(FeaturePlaceContext<NoneFeatureConfiguration> context) {
-        if (!AWGConfigCache.ancientArchwoodExclusionEnabled()) {
-            return false;
-        }
-
         WorldGenLevel level = context.level();
         if (!(level instanceof WorldGenRegion region)) {
             return false;
@@ -34,9 +31,9 @@ public class AncientArchwoodGroundFeature extends Feature<NoneFeatureConfigurati
 
         BlockPos pos = context.origin();
 
-        // Only decorate the circular exclusion buffer, never the wider forest.
+        // Keep the decorative ground treatment local to Ancient Archwood structures.
         if (!AncientArchwoodExclusionPlacement.isWithinAncientExclusion(
-                region, pos, AWGConfigCache.ancientArchwoodExclusionRadius())) {
+                region, pos, DECORATION_RADIUS)) {
             return false;
         }
 
@@ -59,8 +56,6 @@ public class AncientArchwoodGroundFeature extends Feature<NoneFeatureConfigurati
         RandomSource random = context.random();
         int roll = random.nextInt(100);
 
-        // Keep most of the clearing green, with scattered weathered stone,
-        // moss and a small number of damp water patches.
         if (roll < 45) {
             level.setBlock(pos, Blocks.COBBLESTONE.defaultBlockState(), 2);
         } else if (roll < 85) {
