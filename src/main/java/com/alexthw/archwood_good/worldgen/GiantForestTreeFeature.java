@@ -24,7 +24,9 @@ public class GiantForestTreeFeature extends Feature<NoneFeatureConfiguration> {
             "giant_purple_archwood_tree",
             "giant_yellow_archwood_tree",
             "giant_orange_archwood_tree",
-            "giant_white_archwood_tree"
+            "giant_white_archwood_tree",
+            "giant_cyan_archwood_tree",
+            "giant_pink_archwood_tree"
     };
 
     public GiantForestTreeFeature(Codec<NoneFeatureConfiguration> codec) {
