@@ -302,6 +302,12 @@ public class AWGBlockRegistry {
     public static BlockRegistryWrapper<ArchfruitPod> LIGHTCHEE_POD = registerBlockForAWG("lightchee_pod",
             () -> new ArchfruitPod(TagKey.create(Registries.BLOCK, ArchwoodGood.res("white_archwood_logs"))));
 
+    public static BlockRegistryWrapper<ArchfruitPod> WISPBERRY_POD = registerBlockForAWG("wispberry_pod",
+            () -> new ArchfruitPod(TagKey.create(Registries.BLOCK, ArchwoodGood.res("cyan_archwood_logs"))));
+
+    public static BlockRegistryWrapper<ArchfruitPod> HEARTBLOSSOM_POD = registerBlockForAWG("heartblossom_pod",
+            () -> new ArchfruitPod(TagKey.create(Registries.BLOCK, ArchwoodGood.res("pink_archwood_logs"))));
+
     //      ┌──────────────────────────────────────────────────────────┐
     //      │                           Init                           │
     //      └──────────────────────────────────────────────────────────┘
