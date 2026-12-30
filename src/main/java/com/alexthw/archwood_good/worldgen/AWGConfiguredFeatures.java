@@ -28,6 +28,8 @@ public class AWGConfiguredFeatures {
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> NATURAL_ORANGE_TREE_KEY = register("natural_orange_archwood_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> NATURAL_WHITE_TREE_KEY = register("natural_white_archwood_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> NATURAL_CYAN_TREE_KEY = register("natural_cyan_archwood_tree");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> NATURAL_PINK_TREE_KEY = register("natural_pink_archwood_tree");
     public static final ResourceKey<ConfiguredFeature<?, ?>> MIXED_ORANGE_WHITE_KEY = register("mixed_orange_white_archwoods");
 
     /** Kept for compatibility with AWGBiomeModifier. */
