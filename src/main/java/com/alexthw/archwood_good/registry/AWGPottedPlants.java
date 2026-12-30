@@ -57,6 +57,10 @@ public final class AWGPottedPlants {
                     POTTED_WHITE_ARCHWOOD_SAPLING);
             flowerPot.addPlant(BuiltInRegistries.BLOCK.getKey(AWGBlockRegistry.FADING_ARCHWOOD_SAPLING.get()),
                     POTTED_FADING_ARCHWOOD_SAPLING);
+            flowerPot.addPlant(BuiltInRegistries.BLOCK.getKey(AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get()),
+                    POTTED_CYAN_ARCHWOOD_SAPLING);
+            flowerPot.addPlant(BuiltInRegistries.BLOCK.getKey(AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get()),
+                    POTTED_PINK_ARCHWOOD_SAPLING);
         });
     }
 }
