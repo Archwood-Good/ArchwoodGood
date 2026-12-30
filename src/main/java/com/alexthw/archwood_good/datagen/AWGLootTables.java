@@ -132,7 +132,7 @@ public class AWGLootTables extends LootTableProvider {
                     com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get());
             registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get());
             add(com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get(),
-                    LootTable.lootTable().withPool(POD_BUILDER(com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get().asItem(),
+                    LootTable.lootTable().withPool(POD_BUILDER(com.alexthw.archwood_good.registry.AWGItemRegistry.WISPBERRY_POD.get(),
                             com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get())));
 
             registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_LOG.get());
@@ -141,7 +141,7 @@ public class AWGLootTables extends LootTableProvider {
                     com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get());
             registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get());
             add(com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get(),
-                    LootTable.lootTable().withPool(POD_BUILDER(com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get().asItem(),
+                    LootTable.lootTable().withPool(POD_BUILDER(com.alexthw.archwood_good.registry.AWGItemRegistry.HEARTBLOSSOM_POD.get(),
                             com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get())));
 
         }
