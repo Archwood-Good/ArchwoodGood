@@ -36,6 +36,18 @@ public class AWGItemRegistry {
     public static FoodProperties LIGHTCHEE_FOOD = new FoodProperties.Builder().nutrition(4).saturationModifier(0.6F)
             .effect(() -> new MobEffectInstance(MobEffects.BLINDNESS, 5 * 20), 1.0f).alwaysEdible().build();
 
+    public static final FoodProperties WISPBERRY_FOOD = new FoodProperties.Builder().nutrition(4).saturationModifier(0.6F)
+            .effect(() -> new MobEffectInstance(MobEffects.INVISIBILITY, 20 * 20), 1.0F).alwaysEdible().build();
+
+    public static final FoodProperties HEARTBLOSSOM_FOOD = new FoodProperties.Builder().nutrition(4).saturationModifier(0.6F)
+            .effect(() -> new MobEffectInstance(MobEffects.REGENERATION, 25 * 20, 0), 1.0F).alwaysEdible().build();
+
+    public static final ItemRegistryWrapper<Item> WISPBERRY_POD = registerItemForAWG("wispberry_pod", () ->
+            new ItemNameBlockItem(AWGBlockRegistry.WISPBERRY_POD.get(), new Item.Properties().food(WISPBERRY_FOOD)));
+
+    public static final ItemRegistryWrapper<Item> HEARTBLOSSOM_POD = registerItemForAWG("heartblossom_pod", () ->
+            new ItemNameBlockItem(AWGBlockRegistry.HEARTBLOSSOM_POD.get(), new Item.Properties().food(HEARTBLOSSOM_FOOD)));
+
     public static final ItemRegistryWrapper<Item> LIGHTCHEE_POD = registerItemForAWG("lightchee_pod", () -> new ItemNameBlockItem(AWGBlockRegistry.LIGHTCHEE_POD.get(),
             new Item.Properties().food(LIGHTCHEE_FOOD)));
 
