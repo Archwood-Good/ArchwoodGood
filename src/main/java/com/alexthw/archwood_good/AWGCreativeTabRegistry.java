@@ -1,6 +1,7 @@
 package com.alexthw.archwood_good;
 
 import com.alexthw.archwood_good.registry.AWGBlockRegistry;
+import com.alexthw.archwood_good.registry.AWGItemRegistry;
 import com.hollingsworth.arsnouveau.setup.registry.CreativeTabRegistry;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -27,6 +28,11 @@ public class AWGCreativeTabRegistry {
                         output.accept(new ItemStack(item, 1));
                     }
                 }
+                // Fruit items are registered separately from their crop blocks.
+                output.accept(AWGItemRegistry.DAWNBERRY_POD.get());
+                output.accept(AWGItemRegistry.LIGHTCHEE_POD.get());
+                output.accept(AWGItemRegistry.WISPBERRY_POD.get());
+                output.accept(AWGItemRegistry.HEARTBLOSSOM_POD.get());
 
             }).withTabsBefore(CreativeTabRegistry.BLOCKS.getKey())
             .build());
