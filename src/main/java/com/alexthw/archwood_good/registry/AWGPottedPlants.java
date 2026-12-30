@@ -26,6 +26,12 @@ public final class AWGPottedPlants {
     public static final DeferredHolder<Block, ? extends Block> POTTED_WHITE_ARCHWOOD_SAPLING =
             register("potted_white_archwood_sapling", () -> AWGBlockRegistry.WHITE_ARCHWOOD_SAPLING.get());
 
+    public static final DeferredHolder<Block, ? extends Block> POTTED_CYAN_ARCHWOOD_SAPLING =
+            register("potted_cyan_archwood_sapling", () -> AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get());
+
+    public static final DeferredHolder<Block, ? extends Block> POTTED_PINK_ARCHWOOD_SAPLING =
+            register("potted_pink_archwood_sapling", () -> AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get());
+
     public static final DeferredHolder<Block, ? extends Block> POTTED_FADING_ARCHWOOD_SAPLING =
             register("potted_archwood_sapling", () -> AWGBlockRegistry.FADING_ARCHWOOD_SAPLING.get());
 
