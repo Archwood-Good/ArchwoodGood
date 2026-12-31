@@ -155,7 +155,9 @@ public class AWGItemTagsProvider extends ItemTagsProvider {
                 AWGBlockRegistry.PURPLE_ARCHWOOD_PLANK.get().asItem(),
 
                 AWGBlockRegistry.ORANGE_ARCHWOOD_PLANK.get().asItem(),
-                AWGBlockRegistry.WHITE_ARCHWOOD_PLANK.get().asItem()
+                AWGBlockRegistry.WHITE_ARCHWOOD_PLANK.get().asItem(),
+                AWGBlockRegistry.CYAN_ARCHWOOD_PLANK.get().asItem(),
+                AWGBlockRegistry.PINK_ARCHWOOD_PLANK.get().asItem()
         ).addOptional(ElementalModule.YELLOW_ARCHWOOD_PLANK.getId());
     }
 }
