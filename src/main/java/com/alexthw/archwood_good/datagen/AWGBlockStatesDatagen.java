@@ -36,9 +36,7 @@ public class AWGBlockStatesDatagen {
             protected void registerStatesAndModels() {
                 for (WoodType woodType : WoodTypeRegistry.INSTANCE) {
                     String woodTypeId = woodType.getId().toString();
-                    if (woodTypeId.matches(ArchwoodGood.MODID + ":.*") &&
-                            !woodTypeId.equals(ArchwoodGood.MODID + ":cyan_archwood") &&
-                            !woodTypeId.equals(ArchwoodGood.MODID + ":pink_archwood")) {
+                    if (woodTypeId.matches(ArchwoodGood.MODID + ":.*")) {
                         Block log = woodType.log;
                         Block stripped_log = woodType.getBlockOfThis(VanillaWoodChildKeys.STRIPPED_LOG);
                         Block wood = woodType.getBlockOfThis(VanillaWoodChildKeys.WOOD);
@@ -91,39 +89,7 @@ public class AWGBlockStatesDatagen {
 
                 }
 
-                // Cyan and Pink are generated explicitly by Archwood Good, independent of Moonlight discovery.
-                Block[] cyanPinkLogs = {AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get(), AWGBlockRegistry.PINK_ARCHWOOD_LOG.get()};
-                Block[] cyanPinkStrippedLogs = {AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get(), AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get()};
-                Block[] cyanPinkWoods = {AWGBlockRegistry.CYAN_ARCHWOOD_WOOD.get(), AWGBlockRegistry.PINK_ARCHWOOD_WOOD.get()};
-                Block[] cyanPinkStrippedWoods = {AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_WOOD.get(), AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_WOOD.get()};
-                Block[] cyanPinkLeaves = {AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get(), AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get()};
-                Block[] cyanPinkPlanks = {AWGBlockRegistry.CYAN_ARCHWOOD_PLANK.get(), AWGBlockRegistry.PINK_ARCHWOOD_PLANK.get()};
-                Block[] cyanPinkSlabs = {AWGBlockRegistry.CYAN_ARCHWOOD_SLAB.get(), AWGBlockRegistry.PINK_ARCHWOOD_SLAB.get()};
-                Block[] cyanPinkStairs = {AWGBlockRegistry.CYAN_ARCHWOOD_STAIRS.get(), AWGBlockRegistry.PINK_ARCHWOOD_STAIRS.get()};
-                Block[] cyanPinkSaplings = {AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get(), AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get()};
-                Block[] cyanPinkBarrels = {AWGBlockRegistry.CYAN_ARCHWOOD_BARREL.get(), AWGBlockRegistry.PINK_ARCHWOOD_BARREL.get()};
 
-                for (int i = 0; i < cyanPinkLogs.length; i++) {
-                    Block log = cyanPinkLogs[i];
-                    Block strippedLog = cyanPinkStrippedLogs[i];
-                    Block wood = cyanPinkWoods[i];
-                    Block strippedWood = cyanPinkStrippedWoods[i];
-                    Block leaves = cyanPinkLeaves[i];
-                    Block planks = cyanPinkPlanks[i];
-
-                    generateLogFiles(log, models(), this);
-                    generateStrippedLogFiles(strippedLog, models(), this);
-                    generateWoodFiles(wood, log, models(), this);
-                    generateWoodFiles(strippedWood, strippedLog, models(), this);
-                    generateLeavesFiles(leaves, models(), this);
-                    simpleBlock(planks);
-                    slabBlock((SlabBlock) cyanPinkSlabs[i], Utils.getID(planks).withPrefix("block/"), Utils.getID(planks).withPrefix("block/"));
-                    stairsBlock((StairBlock) cyanPinkStairs[i], Utils.getID(planks).withPrefix("block/"));
-
-                    simpleBlock(cyanPinkSaplings[i], models().cross(Utils.getID(cyanPinkSaplings[i]).toString(),
-                            Utils.getID(cyanPinkSaplings[i]).withPrefix("block/")).renderType("cutout"));
-                    generateBarrelFiles(cyanPinkBarrels[i], models(), this);
-                }
 
             }
         });
