@@ -30,16 +30,6 @@ public class AWGItemRegistry {
     public static final ItemRegistryWrapper<HangingSignItem> WHITE_ARCHWOOD_HANGING_SIGN = registerItemForAWG(ContentName.WHITE_ARCHWOOD_HANGING_SIGN,
             () -> new HangingSignItem(AWGBlockRegistry.WHITE_ARCHWOOD_HANGING_SIGN.get(), AWGBlockRegistry.WHITE_ARCHWOOD_HANGING_WALL_SIGN.get(), defaultItemProperties().stacksTo(16)));
 
-    public static final ItemRegistryWrapper<SignItem> CYAN_ARCHWOOD_SIGN = registerItemForAWG("cyan_archwood_sign",
-            () -> new SignItem(defaultItemProperties().stacksTo(16), AWGBlockRegistry.CYAN_ARCHWOOD_SIGN.get(), AWGBlockRegistry.CYAN_ARCHWOOD_WALL_SIGN.get()));
-    public static final ItemRegistryWrapper<HangingSignItem> CYAN_ARCHWOOD_HANGING_SIGN = registerItemForAWG("cyan_archwood_hanging_sign",
-            () -> new HangingSignItem(AWGBlockRegistry.CYAN_ARCHWOOD_HANGING_SIGN.get(), AWGBlockRegistry.CYAN_ARCHWOOD_HANGING_WALL_SIGN.get(), defaultItemProperties().stacksTo(16)));
-
-    public static final ItemRegistryWrapper<SignItem> PINK_ARCHWOOD_SIGN = registerItemForAWG("pink_archwood_sign",
-            () -> new SignItem(defaultItemProperties().stacksTo(16), AWGBlockRegistry.PINK_ARCHWOOD_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_WALL_SIGN.get()));
-    public static final ItemRegistryWrapper<HangingSignItem> PINK_ARCHWOOD_HANGING_SIGN = registerItemForAWG("pink_archwood_hanging_sign",
-            () -> new HangingSignItem(AWGBlockRegistry.PINK_ARCHWOOD_HANGING_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_HANGING_WALL_SIGN.get(), defaultItemProperties().stacksTo(16)));
-
     // PODS & FOODS
     public static final ItemRegistryWrapper<Item> DAWNBERRY_POD = registerItemForAWG("dawnberry_pod", () -> new DawnberryItem(AWGBlockRegistry.DAWNBERRY_POD.get()));
 
