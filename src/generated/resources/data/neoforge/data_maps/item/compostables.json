@@ -1,6 +1,15 @@
 {
   "values": {
+    "archwood_good:cyan_archwood_leaves": {
+      "chance": 0.3
+    },
+    "archwood_good:cyan_archwood_sapling": {
+      "chance": 0.3
+    },
     "archwood_good:dawnberry_pod": {
+      "chance": 0.65
+    },
+    "archwood_good:heartblossom_pod": {
       "chance": 0.65
     },
     "archwood_good:lightchee_pod": {
@@ -12,11 +21,20 @@
     "archwood_good:orange_archwood_sapling": {
       "chance": 0.3
     },
+    "archwood_good:pink_archwood_leaves": {
+      "chance": 0.3
+    },
+    "archwood_good:pink_archwood_sapling": {
+      "chance": 0.3
+    },
     "archwood_good:white_archwood_leaves": {
       "chance": 0.3
     },
     "archwood_good:white_archwood_sapling": {
       "chance": 0.3
+    },
+    "archwood_good:wispberry_pod": {
+      "chance": 0.65
     }
   }
 }

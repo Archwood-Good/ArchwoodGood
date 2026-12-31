@@ -6,6 +6,8 @@
     "ars_nouveau:purple_archwood_planks",
     "archwood_good:orange_archwood_planks",
     "archwood_good:white_archwood_planks",
+    "archwood_good:cyan_archwood_planks",
+    "archwood_good:pink_archwood_planks",
     {
       "id": "ars_elemental:yellow_archwood_planks",
       "required": false

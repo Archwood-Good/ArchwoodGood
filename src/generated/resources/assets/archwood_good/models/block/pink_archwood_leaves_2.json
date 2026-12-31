@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "archwood_good:block/pink_archwood_leaves_2"
+  }
+}
