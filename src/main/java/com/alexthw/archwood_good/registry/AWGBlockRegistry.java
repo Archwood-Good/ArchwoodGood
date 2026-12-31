@@ -192,7 +192,7 @@ public class AWGBlockRegistry {
             createLeavesBlock(MapColor.SNOW));
 
     /// ─────────────────────────────────── Cyan & Pink Archwood ────────────────────────────────
-    // Tree-only sets: these intentionally do not join the full WoodType child registry.
+    // Full Archwood Good wood sets, registered through the same WoodType integration as Orange and White.
     public static DeferredHolder<Block, ? extends Block> STRIPPED_CYAN_ARCHWOOD_LOG = addBlockForAWG("stripped_cyan_archwood_log", () ->
             new RotatedPillarBlock(WOOD_PROP));
     public static DeferredHolder<Block, ? extends Block> CYAN_ARCHWOOD_LOG = addBlockForAWG("cyan_archwood_log", () ->
