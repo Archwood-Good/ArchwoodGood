@@ -67,6 +67,7 @@ public class AWGLootTables extends LootTableProvider {
                     Block sapling = woodType.getBlockOfThis(VanillaWoodChildKeys.SAPLING);
                     Block sign = woodType.getBlockOfThis(VanillaWoodChildKeys.SIGN);
                     Block hangingSign = woodType.getBlockOfThis(VanillaWoodChildKeys.HANGING_SIGN);
+                    Block barrel = woodType.getBlockOfThis("barrel");
                     Block archfruit = woodType.getBlockOfThis("archfruit");
 
                     if (leaves != null && sapling != null)
@@ -81,6 +82,7 @@ public class AWGLootTables extends LootTableProvider {
                     if (stairs != null) registerDropSelf(stairs);
                     if (sign != null) registerDropSelf(sign);
                     if (hangingSign != null) registerDropSelf(hangingSign);
+                    if (barrel != null) registerDropSelf(barrel);
                     if (sapling != null) registerDropSelf(sapling);
 
                     if (archfruit != null)
@@ -125,24 +127,7 @@ public class AWGLootTables extends LootTableProvider {
                 }
             }
 
-            // Cyan and Pink Archwood are tree-only sets, so register their drops explicitly.
-            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get());
-            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get());
-            registerLeavesAndSticks(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get(),
-                    com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get());
-            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get());
-            add(com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get(),
-                    LootTable.lootTable().withPool(POD_BUILDER(com.alexthw.archwood_good.registry.AWGItemRegistry.WISPBERRY_POD.get(),
-                            com.alexthw.archwood_good.registry.AWGBlockRegistry.WISPBERRY_POD.get())));
-
-            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_LOG.get());
-            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get());
-            registerLeavesAndSticks(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get(),
-                    com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get());
-            registerDropSelf(com.alexthw.archwood_good.registry.AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get());
-            add(com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get(),
-                    LootTable.lootTable().withPool(POD_BUILDER(com.alexthw.archwood_good.registry.AWGItemRegistry.HEARTBLOSSOM_POD.get(),
-                            com.alexthw.archwood_good.registry.AWGBlockRegistry.HEARTBLOSSOM_POD.get())));
+            // Cyan and Pink drops are generated through their registered WoodTypes.
 
         }
 
