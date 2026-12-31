@@ -101,10 +101,6 @@ public class AWGBlockStatesDatagen {
                 Block[] cyanPinkSlabs = {AWGBlockRegistry.CYAN_ARCHWOOD_SLAB.get(), AWGBlockRegistry.PINK_ARCHWOOD_SLAB.get()};
                 Block[] cyanPinkStairs = {AWGBlockRegistry.CYAN_ARCHWOOD_STAIRS.get(), AWGBlockRegistry.PINK_ARCHWOOD_STAIRS.get()};
                 Block[] cyanPinkSaplings = {AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get(), AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get()};
-                Block[] cyanPinkSigns = {AWGBlockRegistry.CYAN_ARCHWOOD_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_SIGN.get()};
-                Block[] cyanPinkWallSigns = {AWGBlockRegistry.CYAN_ARCHWOOD_WALL_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_WALL_SIGN.get()};
-                Block[] cyanPinkHangingSigns = {AWGBlockRegistry.CYAN_ARCHWOOD_HANGING_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_HANGING_SIGN.get()};
-                Block[] cyanPinkWallHangingSigns = {AWGBlockRegistry.CYAN_ARCHWOOD_HANGING_WALL_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_HANGING_WALL_SIGN.get()};
                 Block[] cyanPinkBarrels = {AWGBlockRegistry.CYAN_ARCHWOOD_BARREL.get(), AWGBlockRegistry.PINK_ARCHWOOD_BARREL.get()};
 
                 for (int i = 0; i < cyanPinkLogs.length; i++) {
@@ -126,9 +122,6 @@ public class AWGBlockStatesDatagen {
 
                     simpleBlock(cyanPinkSaplings[i], models().cross(Utils.getID(cyanPinkSaplings[i]).toString(),
                             Utils.getID(cyanPinkSaplings[i]).withPrefix("block/")).renderType("cutout"));
-                    signBlock((StandingSignBlock) cyanPinkSigns[i], (WallSignBlock) cyanPinkWallSigns[i], Utils.getID(planks).withPrefix("block/"));
-                    hangingSignBlock((CeilingHangingSignBlock) cyanPinkHangingSigns[i],
-                            (WallHangingSignBlock) cyanPinkWallHangingSigns[i], Utils.getID(planks).withPrefix("block/"));
                     generateBarrelFiles(cyanPinkBarrels[i], models(), this);
                 }
 
@@ -181,15 +174,9 @@ public class AWGBlockStatesDatagen {
                         if (sapling != null)
                             getBuilder(Utils.getID(sapling).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
                                     .texture("layer0", Utils.getID(sapling).withPrefix("block/"));
-                        if (sign != null) {
-                            ResourceLocation signTexture = Utils.getID(sign);
-                            if (woodTypeId.equals(ArchwoodGood.MODID + ":cyan_archwood") ||
-                                    woodTypeId.equals(ArchwoodGood.MODID + ":pink_archwood")) {
-                                signTexture = signTexture.withSuffix("_item");
-                            }
+                        if (sign != null)
                             getBuilder(Utils.getID(sign).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
-                                    .texture("layer0", signTexture.withPrefix("item/"));
-                        }
+                                    .texture("layer0", Utils.getID(sign).withPrefix("item/"));
                         if (hangingSign != null)
                             getBuilder(Utils.getID(hangingSign).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
                                     .texture("layer0", Utils.getID(hangingSign).withPrefix("item/"));
@@ -209,8 +196,6 @@ public class AWGBlockStatesDatagen {
                 Block[] cyanPinkSlabs = {AWGBlockRegistry.CYAN_ARCHWOOD_SLAB.get(), AWGBlockRegistry.PINK_ARCHWOOD_SLAB.get()};
                 Block[] cyanPinkStairs = {AWGBlockRegistry.CYAN_ARCHWOOD_STAIRS.get(), AWGBlockRegistry.PINK_ARCHWOOD_STAIRS.get()};
                 Block[] cyanPinkSaplings = {AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get(), AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get()};
-                Block[] cyanPinkSigns = {AWGBlockRegistry.CYAN_ARCHWOOD_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_SIGN.get()};
-                Block[] cyanPinkHangingSigns = {AWGBlockRegistry.CYAN_ARCHWOOD_HANGING_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_HANGING_SIGN.get()};
                 Block[] cyanPinkBarrels = {AWGBlockRegistry.CYAN_ARCHWOOD_BARREL.get(), AWGBlockRegistry.PINK_ARCHWOOD_BARREL.get()};
 
                 for (int i = 0; i < cyanPinkLogs.length; i++) {
@@ -223,8 +208,6 @@ public class AWGBlockStatesDatagen {
                     Block slab = cyanPinkSlabs[i];
                     Block stairs = cyanPinkStairs[i];
                     Block sapling = cyanPinkSaplings[i];
-                    Block sign = cyanPinkSigns[i];
-                    Block hangingSign = cyanPinkHangingSigns[i];
                     Block barrel = cyanPinkBarrels[i];
 
                     getBuilder(Utils.getID(log).toString()).parent(getUncheckedModel(Utils.getID(log)));
@@ -237,10 +220,6 @@ public class AWGBlockStatesDatagen {
                     getBuilder(Utils.getID(stairs).toString()).parent(getUncheckedModel(Utils.getID(stairs)));
                     getBuilder(Utils.getID(sapling).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
                             .texture("layer0", Utils.getID(sapling).withPrefix("block/"));
-                    getBuilder(Utils.getID(sign).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
-                            .texture("layer0", Utils.getID(sign).withSuffix("_item").withPrefix("item/"));
-                    getBuilder(Utils.getID(hangingSign).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
-                            .texture("layer0", Utils.getID(hangingSign).withPrefix("item/"));
                     simpleBlockItem(barrel);
                 }
 
