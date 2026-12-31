@@ -53,5 +53,13 @@ public class MoonlightModule {
                 .childBlock("archfruit", "dawnberry_pod")
                 .childBlockSuffix("barrel", "_barrel");
 
+        woodReg.addSimpleFinder("archwood_good", "cyan_archwood")
+                .childBlock("archfruit", "wispberry_pod")
+                .childBlockSuffix("barrel", "_barrel");
+
+        woodReg.addSimpleFinder("archwood_good", "pink_archwood")
+                .childBlock("archfruit", "heartblossom_pod")
+                .childBlockSuffix("barrel", "_barrel");
+
     }
 }
