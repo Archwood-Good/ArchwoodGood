@@ -89,20 +89,7 @@ public class AWGBlockStatesDatagen {
 
                 }
 
-                // Cyan & Pink Archwood tree-only blockstates.
-                generateLogFiles(AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get(), models(), this);
-                generateLogFiles(AWGBlockRegistry.PINK_ARCHWOOD_LOG.get(), models(), this);
-                generateStrippedLogFiles(AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get(), models(), this);
-                generateStrippedLogFiles(AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get(), models(), this);
-                generateLeavesFiles(AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get(), models(), this);
-                generateLeavesFiles(AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get(), models(), this);
-                simpleBlock(AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get(), models()
-                        .cross("cyan_archwood_sapling", ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "block/cyan_archwood_sapling"))
-                        .renderType("cutout"));
-                simpleBlock(AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get(), models()
-                        .cross("pink_archwood_sapling", ResourceLocation.fromNamespaceAndPath(ArchwoodGood.MODID, "block/pink_archwood_sapling"))
-                        .renderType("cutout"));
-
+                // Cyan and Pink are generated through their registered WoodTypes.
 
             }
         });
@@ -165,19 +152,7 @@ public class AWGBlockStatesDatagen {
 
                 }
 
-                // Cyan & Pink Archwood tree-only blocks.
-                for (Block log : new Block[]{AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get(), AWGBlockRegistry.PINK_ARCHWOOD_LOG.get()}) {
-                    getBuilder(Utils.getID(log).toString()).parent(getUncheckedModel(Utils.getID(log)));
-                }
-                for (Block log : new Block[]{AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get(), AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get()}) {
-                    getBuilder(Utils.getID(log).toString()).parent(getUncheckedModel(Utils.getID(log)));
-                }
-                simpleBlockItem(AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get());
-                simpleBlockItem(AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get());
-                for (Block sapling : new Block[]{AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get(), AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get()}) {
-                    getBuilder(Utils.getID(sapling).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
-                            .texture("layer0", Utils.getID(sapling).withPrefix("block/"));
-                }
+                // Cyan and Pink child item models are generated through their registered WoodTypes.
 
                 // ARCHFRUITS
                 withExistingParent(Utils.getID(AWGItemRegistry.DAWNBERRY_POD).getPath(), GENERATED).texture("layer0", Utils.getID(AWGItemRegistry.DAWNBERRY_POD).withPrefix("item/archfruit/"));
