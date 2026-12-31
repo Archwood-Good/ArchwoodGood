@@ -236,25 +236,6 @@ public class AWGBlockRegistry {
     public static DeferredHolder<Block, ? extends Block> PINK_ARCHWOOD_WOOD = addBlockForAWG("pink_archwood_wood", () ->
             new StrippableLog(WOOD_PROP, () -> STRIPPED_PINK_ARCHWOOD_WOOD.get()));
 
-    // Standing, wall, hanging and wall-hanging signs
-    public static final BlockRegistryWrapper<StandingSignBlock> CYAN_ARCHWOOD_SIGN = registerBlockForAWG("cyan_archwood_sign",
-            () -> new StandingSignBlock(CYAN_ARCHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SIGN)));
-    public static final BlockRegistryWrapper<WallSignBlock> CYAN_ARCHWOOD_WALL_SIGN = registerBlockForAWG("cyan_archwood_wall_sign",
-            () -> new WallSignBlock(CYAN_ARCHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_SIGN)));
-    public static final BlockRegistryWrapper<CeilingHangingSignBlock> CYAN_ARCHWOOD_HANGING_SIGN = registerBlockForAWG("cyan_archwood_hanging_sign",
-            () -> new CeilingHangingSignBlock(CYAN_ARCHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_HANGING_SIGN)));
-    public static final BlockRegistryWrapper<WallHangingSignBlock> CYAN_ARCHWOOD_HANGING_WALL_SIGN = registerBlockForAWG("cyan_archwood_wall_hanging_sign",
-            () -> new WallHangingSignBlock(CYAN_ARCHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN)));
-
-    public static final BlockRegistryWrapper<StandingSignBlock> PINK_ARCHWOOD_SIGN = registerBlockForAWG("pink_archwood_sign",
-            () -> new StandingSignBlock(PINK_ARCHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SIGN)));
-    public static final BlockRegistryWrapper<WallSignBlock> PINK_ARCHWOOD_WALL_SIGN = registerBlockForAWG("pink_archwood_wall_sign",
-            () -> new WallSignBlock(PINK_ARCHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_SIGN)));
-    public static final BlockRegistryWrapper<CeilingHangingSignBlock> PINK_ARCHWOOD_HANGING_SIGN = registerBlockForAWG("pink_archwood_hanging_sign",
-            () -> new CeilingHangingSignBlock(PINK_ARCHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_HANGING_SIGN)));
-    public static final BlockRegistryWrapper<WallHangingSignBlock> PINK_ARCHWOOD_HANGING_WALL_SIGN = registerBlockForAWG("pink_archwood_wall_hanging_sign",
-            () -> new WallHangingSignBlock(PINK_ARCHWOOD, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN)));
-
     // Barrels
     public static BlockRegistryWrapper<BarrelBlock> CYAN_ARCHWOOD_BARREL = registerBlockAndItemForAWG("cyan_archwood_barrel", () ->
             new BarrelBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BARREL)));
