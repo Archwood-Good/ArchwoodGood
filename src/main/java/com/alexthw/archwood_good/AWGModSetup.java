@@ -27,13 +27,6 @@ public class AWGModSetup {
         event.modify(BlockEntityType.SIGN, AWGBlockRegistry.WHITE_ARCHWOOD_SIGN.get(), AWGBlockRegistry.WHITE_ARCHWOOD_WALL_SIGN.get());
         event.modify(BlockEntityType.HANGING_SIGN, AWGBlockRegistry.WHITE_ARCHWOOD_HANGING_SIGN.get(), AWGBlockRegistry.WHITE_ARCHWOOD_HANGING_WALL_SIGN.get());
 
-        // Cyan and Pink Archwood
-        event.modify(BlockEntityType.SIGN, AWGBlockRegistry.CYAN_ARCHWOOD_SIGN.get(), AWGBlockRegistry.CYAN_ARCHWOOD_WALL_SIGN.get());
-        event.modify(BlockEntityType.HANGING_SIGN, AWGBlockRegistry.CYAN_ARCHWOOD_HANGING_SIGN.get(), AWGBlockRegistry.CYAN_ARCHWOOD_HANGING_WALL_SIGN.get());
-
-        event.modify(BlockEntityType.SIGN, AWGBlockRegistry.PINK_ARCHWOOD_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_WALL_SIGN.get());
-        event.modify(BlockEntityType.HANGING_SIGN, AWGBlockRegistry.PINK_ARCHWOOD_HANGING_SIGN.get(), AWGBlockRegistry.PINK_ARCHWOOD_HANGING_WALL_SIGN.get());
-
         //      ┌──────────────────────────────────────────────────────────┐
         //      │                       Ars Nouveau                        │
         //      └──────────────────────────────────────────────────────────┘
