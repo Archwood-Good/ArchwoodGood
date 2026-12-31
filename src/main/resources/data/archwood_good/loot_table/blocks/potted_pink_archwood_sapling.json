@@ -7,7 +7,17 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:flower_pot"
-        },
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
         {
           "type": "minecraft:item",
           "name": "archwood_good:pink_archwood_sapling"
