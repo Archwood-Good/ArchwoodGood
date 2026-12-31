@@ -186,43 +186,6 @@ public class AWGBlockStatesDatagen {
 
                 }
 
-                // Cyan and Pink item models are generated explicitly by Archwood Good.
-                Block[] cyanPinkLogs = {AWGBlockRegistry.CYAN_ARCHWOOD_LOG.get(), AWGBlockRegistry.PINK_ARCHWOOD_LOG.get()};
-                Block[] cyanPinkStrippedLogs = {AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_LOG.get(), AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_LOG.get()};
-                Block[] cyanPinkWoods = {AWGBlockRegistry.CYAN_ARCHWOOD_WOOD.get(), AWGBlockRegistry.PINK_ARCHWOOD_WOOD.get()};
-                Block[] cyanPinkStrippedWoods = {AWGBlockRegistry.STRIPPED_CYAN_ARCHWOOD_WOOD.get(), AWGBlockRegistry.STRIPPED_PINK_ARCHWOOD_WOOD.get()};
-                Block[] cyanPinkLeaves = {AWGBlockRegistry.CYAN_ARCHWOOD_LEAVES.get(), AWGBlockRegistry.PINK_ARCHWOOD_LEAVES.get()};
-                Block[] cyanPinkPlanks = {AWGBlockRegistry.CYAN_ARCHWOOD_PLANK.get(), AWGBlockRegistry.PINK_ARCHWOOD_PLANK.get()};
-                Block[] cyanPinkSlabs = {AWGBlockRegistry.CYAN_ARCHWOOD_SLAB.get(), AWGBlockRegistry.PINK_ARCHWOOD_SLAB.get()};
-                Block[] cyanPinkStairs = {AWGBlockRegistry.CYAN_ARCHWOOD_STAIRS.get(), AWGBlockRegistry.PINK_ARCHWOOD_STAIRS.get()};
-                Block[] cyanPinkSaplings = {AWGBlockRegistry.CYAN_ARCHWOOD_SAPLING.get(), AWGBlockRegistry.PINK_ARCHWOOD_SAPLING.get()};
-                Block[] cyanPinkBarrels = {AWGBlockRegistry.CYAN_ARCHWOOD_BARREL.get(), AWGBlockRegistry.PINK_ARCHWOOD_BARREL.get()};
-
-                for (int i = 0; i < cyanPinkLogs.length; i++) {
-                    Block log = cyanPinkLogs[i];
-                    Block strippedLog = cyanPinkStrippedLogs[i];
-                    Block wood = cyanPinkWoods[i];
-                    Block strippedWood = cyanPinkStrippedWoods[i];
-                    Block leaves = cyanPinkLeaves[i];
-                    Block planks = cyanPinkPlanks[i];
-                    Block slab = cyanPinkSlabs[i];
-                    Block stairs = cyanPinkStairs[i];
-                    Block sapling = cyanPinkSaplings[i];
-                    Block barrel = cyanPinkBarrels[i];
-
-                    getBuilder(Utils.getID(log).toString()).parent(getUncheckedModel(Utils.getID(log)));
-                    getBuilder(Utils.getID(strippedLog).toString()).parent(getUncheckedModel(Utils.getID(strippedLog)));
-                    getBuilder(Utils.getID(wood).toString()).parent(getUncheckedModel(Utils.getID(wood)));
-                    getBuilder(Utils.getID(strippedWood).toString()).parent(getUncheckedModel(Utils.getID(strippedWood)));
-                    simpleBlockItem(leaves);
-                    simpleBlockItem(planks);
-                    getBuilder(Utils.getID(slab).toString()).parent(getUncheckedModel(Utils.getID(slab)));
-                    getBuilder(Utils.getID(stairs).toString()).parent(getUncheckedModel(Utils.getID(stairs)));
-                    getBuilder(Utils.getID(sapling).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
-                            .texture("layer0", Utils.getID(sapling).withPrefix("block/"));
-                    simpleBlockItem(barrel);
-                }
-
                 // ARCHFRUITS
                 withExistingParent(Utils.getID(AWGItemRegistry.DAWNBERRY_POD).getPath(), GENERATED).texture("layer0", Utils.getID(AWGItemRegistry.DAWNBERRY_POD).withPrefix("item/archfruit/"));
                 withExistingParent(Utils.getID(AWGItemRegistry.LIGHTCHEE_POD).getPath(), GENERATED).texture("layer0", Utils.getID(AWGItemRegistry.LIGHTCHEE_POD).withPrefix("item/archfruit/"));
