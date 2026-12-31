@@ -140,9 +140,15 @@ public class AWGBlockStatesDatagen {
                         if (sapling != null)
                             getBuilder(Utils.getID(sapling).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
                                     .texture("layer0", Utils.getID(sapling).withPrefix("block/"));
-                        if (sign != null)
+                        if (sign != null) {
+                            ResourceLocation signTexture = Utils.getID(sign);
+                            if (woodTypeId.equals(ArchwoodGood.MODID + ":cyan_archwood") ||
+                                    woodTypeId.equals(ArchwoodGood.MODID + ":pink_archwood")) {
+                                signTexture = signTexture.withSuffix("_item");
+                            }
                             getBuilder(Utils.getID(sign).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
-                                    .texture("layer0", Utils.getID(sign).withPrefix("item/"));
+                                    .texture("layer0", signTexture.withPrefix("item/"));
+                        }
                         if (hangingSign != null)
                             getBuilder(Utils.getID(hangingSign).toString()).parent(new ModelFile.UncheckedModelFile("item/generated"))
                                     .texture("layer0", Utils.getID(hangingSign).withPrefix("item/"));
